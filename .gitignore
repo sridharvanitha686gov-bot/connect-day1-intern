@@ -1,0 +1,15 @@
+﻿.venv
+backend/.venv
+frontend/node_modules
+node_modules
+data/*.db
+data/*.db-shm
+data/*.db-wal
+data/.jwt_secret
+uploads
+__pycache__
+*.pyc
+.pytest_cache
+*.log
+.vercel
+.vercelignore.local
